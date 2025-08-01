@@ -1,0 +1,11 @@
+TransactionID,Date,Description,Amount,Department,Status
+TXN001,2025-07-25,Office Supplies,-5000,Admin,Completed
+TXN002,2025-07-26,Client Dinner,-8500,Sales,Completed
+TXN003,2025-07-26,Software License,,IT,Completed
+TXN004,2025-07-27,Travel Reimbursement,15000,Consulting,Pending
+TXN005,2025-07-28,Marketing Campaign,-120000,Marketing,Completed
+TXN006,2025-10-05,Server Maintenance,-75000,IT,Completed
+TXN007,2025-07-29,Furniture,50000,Admin,Completed
+TXN008,2025-07-30,Salary Advance,30000,HR,Pending
+TXN002,2025-07-26,Client Dinner,-8500,Sales,Completed
+TXN009,30-07-2025,Misc Expense,-2000,Admin,completed
